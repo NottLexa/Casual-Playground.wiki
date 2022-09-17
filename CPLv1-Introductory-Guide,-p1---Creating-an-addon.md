@@ -1,5 +1,3 @@
-# CPLv1 Introductory Guide, part 1 - Creating an addon
-
 ## Introduction
 
 **This is an official introductory guide for Casual Playground Language, version 1. This guide will help you to start programming addons for Casual Playground.**
