@@ -76,6 +76,8 @@ CELL "My First Cell" "Hello world!"
 
 Okay, this is the minimum Casual Playground's CPL compiler requires to compile your cell in-game. You can already run your Casual Playground and include your addon in a new board.
 
+### 3. Test it!
+
 If you did everything right, you will see your addon in the start menu, in "include" panel:
 
 ![figure 1](https://i.imgur.com/8cm6thw.png)
