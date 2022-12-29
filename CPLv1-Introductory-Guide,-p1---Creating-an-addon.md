@@ -68,7 +68,7 @@ CELL "My First Cell" "Hello world!"
 >
 > You can leave `CELL` with no name and description, but when addon file will be compiled in game, name will be set to `"Cell"` and description will be set to `"No description given."`.
 
-> Note: if you want to insert a symbol inside a string value that you use as a string value wrapper (either single quote marks (`'`) or double ones (`"`)), you have to insert it with a backslash (`\`) before it: `\"`/`\'`. It makes single/double quote mark escape characters that are ignored by compiler when finding the end of string value.
+> Note: if you want to insert a symbol inside a string value that you use as a string value wrapper (either single quote marks (`'`) or double ones (`"`)), you have to insert a backslash (`\`) before this symbol so it becomes [an escape character](https://en.wikipedia.org/wiki/Escape_character): `\"`/`\'`. Escape characters are ignored by compiler when finding the end of string value so it just leaves a quote symbol inside a string value.
 >
 > For example, you can write `CELL "Cool cell" "Our professor once said, \"Nothing can be cooler than this cell\"!"`; If compiled and included in game, this cell will have display name `Cool cell` and description `Our professor once said, "Nothing can be cooler than this cell"!`.
 >
