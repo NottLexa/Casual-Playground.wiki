@@ -91,7 +91,7 @@ Now, if you open your object menu with Tab, you will see your cell in the object
 
 Hooray! We've created our first cell. But does nothing and looks very boring. We still need to customize our cell, which will be the next part of this introductory guide.
 
-# Part II: Additional cell chapters + textures
+# Part II: Adding some additional cell chapters + textures
 
 There's a lot of different chapters that can be added to a cell.
 
